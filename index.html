@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shikha Gupta - Portfolio</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">Shikha Gupta</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to My Portfolio</h1>
+            <p>Full-Stack Developer passionate about building scalable web applications</p>
+            <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/project1.jpg.png" alt="Project One" onerror="this.style.display='none'; this.parentElement.innerHTML='Image 1';">
+                </div>
+                <h3>Project One</h3>
+                <p>Description of the first project goes here. It showcases my skills and expertise.</p>
+                <a href="#" class="btn btn-secondary">View Project</a>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/project2.jpg.jpeg" alt="Project Two" onerror="this.style.display='none'; this.parentElement.innerHTML='Image 2';">
+                </div>
+                <h3>Project Two</h3>
+                <p>Description of the second project goes here. It demonstrates my capabilities.</p>
+                <a href="#" class="btn btn-secondary">View Project</a>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/project3.jpg.jpeg" alt="Project Three" onerror="this.style.display='none'; this.parentElement.innerHTML='Image 3';">
+                </div>
+                <h3>Project Three</h3>
+                <p>Description of the third project goes here. It highlights my achievements.</p>
+                <a href="#" class="btn btn-secondary">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <h2>Skills & Technologies</h2>
+        <div class="skills-grid">
+            <div class="skill-item">HTML5</div>
+            <div class="skill-item">CSS3</div>
+            <div class="skill-item">JavaScript</div>
+            <div class="skill-item">React</div>
+            <div class="skill-item">Node.js</div>
+            <div class="skill-item">Git</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Shikha Gupta. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
+

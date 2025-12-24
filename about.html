@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shikha Gupta - About</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">Shikha Gupta</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <h1>About Me</h1>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/profile.jpg.jpg" alt="Shikha Gupta - Profile Picture" class="profile-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'placeholder-image\'>Profile Image</div>';">
+                </div>
+                <div class="about-text">
+                    <h2>Hello, I'm Shikha Gupta</h2>
+                    <p>I am a Computer Science Engineering student with a strong interest in full-stack development. I enjoy building responsive websites and learning modern web technologies.</p>
+                    <p>I'm passionate about creating beautiful and functional web applications. With a strong foundation in front-end and back-end development, I bring ideas to life through clean code and intuitive design. My journey in web development started with curiosity and continues to evolve as I explore new technologies and build user-centered solutions.</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <h3>Education</h3>
+                            <p>Computer Science Engineering Student</p>
+                        </div>
+                        <div class="detail-item">
+                            <h3>Role</h3>
+                            <p>Full-Stack Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Shikha Gupta. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
+
